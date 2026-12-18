@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: instagram-mcp
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
